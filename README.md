@@ -7,7 +7,7 @@ Personal archive of Data Structures, Algorithms, and Competitive Programming sol
 | Platform | Directory | Status |
 | --- | --- | --- |
 | LeetCode | [`LeetCode/`](./LeetCode) | 1,093 solution files across C++, Python, JavaScript, TypeScript, and SQL |
-| Codeforces | [`Codeforces/`](./Codeforces) | Ready for solutions |
+| Codeforces | [`Codeforces/`](./Codeforces) | 106 C++ solutions + template |
 | CodeChef | [`CodeChef/`](./CodeChef) | Ready for solutions |
 | CSES | [`CSES/`](./CSES) | Ready for solutions |
 
