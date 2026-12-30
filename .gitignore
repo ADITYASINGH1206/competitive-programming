@@ -1,22 +1,14 @@
-# Environment variables and secrets
-.env
-.env.local
+# Study docs and notes
+docs/
 
-# Python caches
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-env/
-venv/
-ENV/
-
-# System and IDE
-.DS_Store
-.idea/
+# Editor / OS
 .vscode/
+.cph/
+.DS_Store
 
-# Logs and scratch
-*.log
-scratch/
+# Compiled binaries and scratch files
+*.bin
+*.out
+*.exe
+tempCodeRunnerFile
+tempCodeRunnerFile.cpp
